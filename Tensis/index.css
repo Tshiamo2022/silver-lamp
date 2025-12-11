@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0B2434;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+div#root {
+    height: 100%;
+    width: 100%;
+    max-height: 400px;
+    max-width: 400px;
+}
+
+main {
+    background-color: #F5F5F5;
+    height: 100%;
+    border-radius: 5px;
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding:25px;
+    
+    
+}
+
+main.game-space > div{
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;   
+}
+button.roll{
+    height: 35px;
+    width:100px;
+    color:white;
+    background-color: green;
+    border-radius: 5px;
+    cursor: pointer;
+    border:none;
+    box-shadow: 4px 4px 4px rgba(0,0,0,.1) ;
+    font-weight: bold;
+    padding:6px;
+}
+
+button.die-button{
+    width:50px;
+    height: 50px;
+    background-color:white;
+    border-radius:5px;
+    border:none;
+    box-shadow: 4px 4px 4px rgba(0,0,0,.1) ;
+    font-weight:bold;
+    cursor: pointer;
+}
